@@ -6,17 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		821750E12F27A9E90094BF5A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 821750DE2F27A9E90094BF5A /* ContentView.swift */; };
+		821750E22F27A9E90094BF5A /* ScrollableTabViewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 821750DF2F27A9E90094BF5A /* ScrollableTabViewApp.swift */; };
+		821750E32F27A9E90094BF5A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 821750DD2F27A9E90094BF5A /* Assets.xcassets */; };
+		821750E62F27AA080094BF5A /* HeaderPageScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 821750E52F27AA080094BF5A /* HeaderPageScrollView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		821750CF2F27A9850094BF5A /* ScrollableTabView.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScrollableTabView.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		821750DD2F27A9E90094BF5A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		821750DE2F27A9E90094BF5A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		821750DF2F27A9E90094BF5A /* ScrollableTabViewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollableTabViewApp.swift; sourceTree = "<group>"; };
+		821750E52F27AA080094BF5A /* HeaderPageScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderPageScrollView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		821750D12F27A9850094BF5A /* ScrollableTabView */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ScrollableTabView;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		821750CC2F27A9850094BF5A /* Frameworks */ = {
@@ -32,7 +35,7 @@
 		821750C62F27A9840094BF5A = {
 			isa = PBXGroup;
 			children = (
-				821750D12F27A9850094BF5A /* ScrollableTabView */,
+				821750E02F27A9E90094BF5A /* ScrollableTabView */,
 				821750D02F27A9850094BF5A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +46,33 @@
 				821750CF2F27A9850094BF5A /* ScrollableTabView.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		821750E02F27A9E90094BF5A /* ScrollableTabView */ = {
+			isa = PBXGroup;
+			children = (
+				821750E42F27A9ED0094BF5A /* Helper */,
+				821750DE2F27A9E90094BF5A /* ContentView.swift */,
+				821750E72F27AB2E0094BF5A /* App */,
+			);
+			path = ScrollableTabView;
+			sourceTree = "<group>";
+		};
+		821750E42F27A9ED0094BF5A /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				821750E52F27AA080094BF5A /* HeaderPageScrollView.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		821750E72F27AB2E0094BF5A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				821750DF2F27A9E90094BF5A /* ScrollableTabViewApp.swift */,
+				821750DD2F27A9E90094BF5A /* Assets.xcassets */,
+			);
+			path = App;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +89,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				821750D12F27A9850094BF5A /* ScrollableTabView */,
 			);
 			name = ScrollableTabView;
 			packageProductDependencies = (
@@ -109,6 +136,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				821750E32F27A9E90094BF5A /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +147,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				821750E12F27A9E90094BF5A /* ContentView.swift in Sources */,
+				821750E62F27AA080094BF5A /* HeaderPageScrollView.swift in Sources */,
+				821750E22F27A9E90094BF5A /* ScrollableTabViewApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -261,6 +292,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -293,6 +325,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
